@@ -82,17 +82,13 @@
   ],
   "bulunan": 191,
   "erisilemeyen": [
-   "Adana/Pozantı",
    "Balıkesir/Havran",
    "Balıkesir/İvrindi",
-   "Çanakkale/Ayvacık",
    "Edirne/Lalapaşa",
    "İzmir/Kınık",
-   "Mersin/Çamlıyayla",
-   "Muğla/Seydikemer",
-   "Tekirdağ/Malkara"
+   "Muğla/Seydikemer"
   ],
-  "tarih": "2026-12-01",
+  "tarih": "2026-12-02",
   "toplam": 269
  },
  "belediye_ilk": {
