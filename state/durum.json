@@ -82,13 +82,18 @@
   ],
   "bulunan": 191,
   "erisilemeyen": [
+   "İstanbul/Sultangazi",
+   "Kocaeli/Kandıra",
+   "Sakarya/Kocaali",
+   "Adana/İl belediyesi",
+   "Balıkesir/Gömeç",
    "Balıkesir/Havran",
    "Balıkesir/İvrindi",
-   "Çanakkale/Bozcaada",
-   "İzmir/Menderes",
-   "Muğla/Seydikemer"
+   "Balıkesir/Sındırgı",
+   "Bursa/Harmancık",
+   "Çanakkale/Çan"
   ],
-  "tarih": "2026-12-03",
+  "tarih": "2026-12-04",
   "toplam": 269
  },
  "belediye_ilk": {
