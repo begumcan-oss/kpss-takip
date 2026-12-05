@@ -82,11 +82,21 @@
   ],
   "bulunan": 191,
   "erisilemeyen": [
+   "Kocaeli/Kandıra",
+   "Sakarya/Karapürçek",
+   "Sakarya/Kocaali",
+   "Adana/Karaisalı",
+   "Balıkesir/Gömeç",
    "Balıkesir/Havran",
+   "Balıkesir/Sındırgı",
+   "Bursa/Harmancık",
+   "Bursa/Keles",
+   "Çanakkale/Çan",
    "İzmir/Kınık",
+   "İzmir/Narlıdere",
    "Muğla/Seydikemer"
   ],
-  "tarih": "2026-12-04",
+  "tarih": "2026-12-05",
   "toplam": 269
  },
  "belediye_ilk": {
