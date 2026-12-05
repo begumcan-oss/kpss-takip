@@ -82,11 +82,14 @@
   ],
   "bulunan": 191,
   "erisilemeyen": [
+   "İstanbul/Çatalca",
    "Sakarya/Karapürçek",
    "Adana/Karaisalı",
    "Balıkesir/Havran",
    "Bursa/Keles",
-   "İzmir/Kınık"
+   "İzmir/Kınık",
+   "Mersin/Akdeniz",
+   "Muğla/Seydikemer"
   ],
   "tarih": "2026-12-05",
   "toplam": 269
@@ -371,6 +374,7 @@
   "10ad2d3ad3bb40f1": "2026-11-11",
   "10bcc2c1c88f6372": "2026-11-12",
   "10c6792ac1f6097f": "2026-11-13",
+  "10d8b828bd747dcd": "2026-12-05",
   "111c5d05f8e788e9": "2026-11-11",
   "1151f8c9f61a6e94": "2026-11-11",
   "115fc1a9bd3f6c13": "2026-12-04",
@@ -879,6 +883,7 @@
   "82c1f5a33f8bcaef": "2026-11-26",
   "82dd4bd6ca6fde8b": "2026-11-27",
   "8314f8ad599a47f8": "2026-11-23",
+  "83336f33fb1fddaa": "2026-12-05",
   "83479694888ee3e4": "2026-12-03",
   "834b77ecdcc0d93e": "2026-11-18",
   "8376039dfa8d51d0": "2026-11-11",
