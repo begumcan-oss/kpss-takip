@@ -80,9 +80,16 @@
   "bulunan": 194,
   "erisilemeyen": [
    "Kocaeli/İl belediyesi",
-   "Balıkesir/Havran"
+   "Kocaeli/Kandıra",
+   "Sakarya/Kocaali",
+   "Balıkesir/Gömeç",
+   "Balıkesir/Havran",
+   "Balıkesir/Sındırgı",
+   "Bursa/Harmancık",
+   "Çanakkale/Çan",
+   "İzmir/Kınık"
   ],
-  "tarih": "2026-12-11",
+  "tarih": "2026-12-12",
   "toplam": 269
  },
  "belediye_ilk": {
