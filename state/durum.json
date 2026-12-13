@@ -82,14 +82,25 @@
    "Kocaeli/İl belediyesi",
    "Kocaeli/Kandıra",
    "Sakarya/Kocaali",
+   "Adana/İl belediyesi",
+   "Adana/Pozantı",
+   "Antalya/Konyaaltı",
    "Balıkesir/Gömeç",
    "Balıkesir/Havran",
+   "Balıkesir/İvrindi",
    "Balıkesir/Sındırgı",
    "Bursa/Harmancık",
+   "Bursa/Keles",
+   "Çanakkale/Ayvacık",
+   "Çanakkale/Bozcaada",
    "Çanakkale/Çan",
-   "İzmir/Kınık"
+   "Edirne/Havsa",
+   "İzmir/Gaziemir",
+   "Mersin/Çamlıyayla",
+   "Mersin/Yenişehir",
+   "Tekirdağ/Malkara"
   ],
-  "tarih": "2026-12-12",
+  "tarih": "2026-12-13",
   "toplam": 269
  },
  "belediye_ilk": {
@@ -1588,7 +1599,6 @@
   "fffc80bfbea21284": "2026-11-29"
  },
  "gunluk": {
-  "2026-11-12": 7,
   "2026-11-13": 0,
   "2026-11-14": 0,
   "2026-11-15": 1,
@@ -1618,7 +1628,8 @@
   "2026-12-09": 3,
   "2026-12-10": 1,
   "2026-12-11": 5,
-  "2026-12-12": 1
+  "2026-12-12": 1,
+  "2026-12-13": 0
  },
  "hata_sayac": {},
  "kuruldu": "2026-11-11",
