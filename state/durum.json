@@ -81,24 +81,10 @@
   "erisilemeyen": [
    "Kocaeli/İl belediyesi",
    "Kocaeli/Kandıra",
-   "Sakarya/Kocaali",
-   "Adana/İl belediyesi",
-   "Adana/Pozantı",
-   "Antalya/Konyaaltı",
-   "Balıkesir/Gömeç",
    "Balıkesir/Havran",
    "Balıkesir/İvrindi",
-   "Balıkesir/Sındırgı",
-   "Bursa/Harmancık",
-   "Bursa/Keles",
-   "Çanakkale/Ayvacık",
-   "Çanakkale/Bozcaada",
-   "Çanakkale/Çan",
-   "Edirne/Havsa",
-   "İzmir/Gaziemir",
-   "Mersin/Çamlıyayla",
    "Mersin/Yenişehir",
-   "Tekirdağ/Malkara"
+   "Muğla/Seydikemer"
   ],
   "tarih": "2026-12-13",
   "toplam": 269
@@ -1636,5 +1622,5 @@
  "son_hatalar": {
   "ana": []
  },
- "son_saglik": "2026-12-12"
+ "son_saglik": "2026-12-13"
 }
