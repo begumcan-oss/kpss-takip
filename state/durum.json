@@ -79,25 +79,12 @@
   ],
   "bulunan": 194,
   "erisilemeyen": [
-   "İstanbul/Arnavutköy",
    "İstanbul/Şişli",
    "Kocaeli/İl belediyesi",
-   "Kocaeli/Kandıra",
-   "Sakarya/İl belediyesi",
-   "Sakarya/Arifiye",
-   "Sakarya/Kocaali",
-   "Adana/İl belediyesi",
-   "Antalya/Demre",
-   "Balıkesir/Gömeç",
-   "Balıkesir/Havran",
-   "Balıkesir/Sındırgı",
-   "Bursa/Harmancık",
-   "Bursa/İznik",
-   "Çanakkale/Bozcaada",
-   "Çanakkale/Çan",
-   "İzmir/Gaziemir"
+   "Antalya/Konyaaltı",
+   "Balıkesir/Havran"
   ],
-  "tarih": "2026-12-16",
+  "tarih": "2026-12-17",
   "toplam": 269
  },
  "belediye_ilk": {
