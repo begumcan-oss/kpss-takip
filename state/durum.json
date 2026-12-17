@@ -81,7 +81,6 @@
   "erisilemeyen": [
    "İstanbul/Şişli",
    "Kocaeli/İl belediyesi",
-   "Antalya/Konyaaltı",
    "Balıkesir/Havran"
   ],
   "tarih": "2026-12-17",
@@ -1754,5 +1753,5 @@
  "son_hatalar": {
   "ana": []
  },
- "son_saglik": "2026-12-16"
+ "son_saglik": "2026-12-17"
 }
