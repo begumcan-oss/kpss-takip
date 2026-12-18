@@ -79,28 +79,13 @@
   ],
   "bulunan": 194,
   "erisilemeyen": [
-   "İstanbul/Arnavutköy",
    "İstanbul/Şişli",
    "Kocaeli/İl belediyesi",
    "Kocaeli/Kandıra",
-   "Sakarya/Ferizli",
-   "Sakarya/Kocaali",
-   "Adana/İl belediyesi",
-   "Adana/Pozantı",
-   "Antalya/Elmalı",
-   "Antalya/Konyaaltı",
-   "Balıkesir/İl belediyesi",
-   "Balıkesir/Gömeç",
    "Balıkesir/Havran",
-   "Balıkesir/Sındırgı",
-   "Bursa/Harmancık",
-   "Çanakkale/Ayvacık",
-   "Çanakkale/Bozcaada",
-   "Çanakkale/Çan",
-   "Mersin/Çamlıyayla",
-   "Tekirdağ/Malkara"
+   "Muğla/Menteşe"
   ],
-  "tarih": "2026-12-17",
+  "tarih": "2026-12-18",
   "toplam": 269
  },
  "belediye_ilk": {
