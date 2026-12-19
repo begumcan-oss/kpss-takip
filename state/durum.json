@@ -79,13 +79,15 @@
   ],
   "bulunan": 194,
   "erisilemeyen": [
+   "İstanbul/İl belediyesi",
    "İstanbul/Şişli",
    "Kocaeli/İl belediyesi",
-   "Kocaeli/Kandıra",
    "Balıkesir/Havran",
-   "Muğla/Menteşe"
+   "Edirne/İpsala",
+   "Mersin/Akdeniz",
+   "Muğla/Seydikemer"
   ],
-  "tarih": "2026-12-18",
+  "tarih": "2026-12-19",
   "toplam": 269
  },
  "belediye_ilk": {
@@ -1853,5 +1855,5 @@
  "son_hatalar": {
   "ana": []
  },
- "son_saglik": "2026-12-18"
+ "son_saglik": "2026-12-19"
 }
