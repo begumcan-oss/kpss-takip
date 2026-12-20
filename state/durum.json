@@ -81,15 +81,9 @@
   "erisilemeyen": [
    "İstanbul/Şişli",
    "Kocaeli/İl belediyesi",
-   "Kocaeli/Kandıra",
-   "Sakarya/Kocaali",
-   "Balıkesir/Gömeç",
+   "Antalya/Konyaaltı",
    "Balıkesir/Havran",
-   "Balıkesir/Sındırgı",
-   "Bursa/Harmancık",
    "Çanakkale/Bayramiç",
-   "Çanakkale/Çan",
-   "Edirne/İpsala",
    "Muğla/Seydikemer"
   ],
   "tarih": "2026-12-20",
@@ -1398,6 +1392,7 @@
   "b3dcd5b8de46948f": "2026-11-19",
   "b403fe9e4d86598b": "2026-11-11",
   "b41f7ab085d468e1": "2026-11-23",
+  "b47e6dcee6f14884": "2026-12-20",
   "b4801fda8306f6de": "2026-12-10",
   "b4bf4669d7ef0f7d": "2026-11-26",
   "b4c97e4bf730dea8": "2026-11-12",
@@ -1803,6 +1798,7 @@
   "fca376cb6e2e9df4": "2026-11-16",
   "fcd58e868e556d29": "2026-11-16",
   "fcf0367c9c306900": "2026-11-13",
+  "fcfbac1022bd3d2b": "2026-12-20",
   "fd3bb939f401e22c": "2026-12-10",
   "fd4cc5e91ded0686": "2026-12-16",
   "fd517d33b78871f2": "2026-12-08",
@@ -1859,7 +1855,7 @@
   "2026-12-17": 2,
   "2026-12-18": 4,
   "2026-12-19": 0,
-  "2026-12-20": 1
+  "2026-12-20": 2
  },
  "hata_sayac": {},
  "kuruldu": "2026-11-11",
