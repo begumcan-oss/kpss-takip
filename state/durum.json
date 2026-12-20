@@ -81,12 +81,18 @@
   "erisilemeyen": [
    "İstanbul/Şişli",
    "Kocaeli/İl belediyesi",
-   "Antalya/Konyaaltı",
+   "Kocaeli/Kandıra",
+   "Sakarya/Kocaali",
+   "Balıkesir/Gömeç",
    "Balıkesir/Havran",
+   "Balıkesir/Sındırgı",
+   "Bursa/Harmancık",
+   "Çanakkale/Bayramiç",
+   "Çanakkale/Çan",
    "Edirne/İpsala",
    "Muğla/Seydikemer"
   ],
-  "tarih": "2026-12-19",
+  "tarih": "2026-12-20",
   "toplam": 269
  },
  "belediye_ilk": {
