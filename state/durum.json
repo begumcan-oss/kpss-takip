@@ -1873,7 +1873,6 @@
   "fffc80bfbea21284": "2026-11-29"
  },
  "gunluk": {
-  "2026-11-21": 0,
   "2026-11-22": 0,
   "2026-11-23": 3,
   "2026-11-24": 5,
@@ -1903,12 +1902,18 @@
   "2026-12-18": 4,
   "2026-12-19": 0,
   "2026-12-20": 2,
-  "2026-12-21": 9
+  "2026-12-21": 9,
+  "2026-12-22": 0
  },
  "hata_sayac": {},
  "kuruldu": "2026-11-11",
  "son_hatalar": {
-  "ana": []
+  "ana": [
+   "resmigazete.gov.tr (zaman aşımı)",
+   "iskur.gov.tr (memur) (bağlantı kurulamadı)",
+   "iskur.gov.tr (işçi) (bağlantı kurulamadı)",
+   "osym.gov.tr (zaman aşımı)"
+  ]
  },
  "son_saglik": "2026-12-21"
 }
