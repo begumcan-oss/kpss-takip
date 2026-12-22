@@ -79,48 +79,10 @@
   ],
   "bulunan": 194,
   "erisilemeyen": [
-   "İstanbul/İl belediyesi",
-   "İstanbul/Arnavutköy",
-   "İstanbul/Avcılar",
+   "İstanbul/Bahçelievler",
    "İstanbul/Şişli",
-   "Kocaeli/Kandıra",
-   "Sakarya/İl belediyesi",
-   "Sakarya/Arifiye",
-   "Sakarya/Ferizli",
-   "Sakarya/Kocaali",
-   "Sakarya/Pamukova",
-   "Sakarya/Taraklı",
-   "Adana/İl belediyesi",
-   "Adana/Çukurova",
-   "Adana/Feke",
-   "Adana/Pozantı",
-   "Antalya/Elmalı",
-   "Antalya/Konyaaltı",
-   "Antalya/Korkuteli",
-   "Balıkesir/Dursunbey",
-   "Balıkesir/Gömeç",
    "Balıkesir/Havran",
-   "Balıkesir/Sındırgı",
-   "Bursa/Gemlik",
-   "Bursa/Harmancık",
-   "Bursa/İznik",
-   "Çanakkale/Ayvacık",
-   "Çanakkale/Çan",
-   "Çanakkale/Gökçeada",
-   "Edirne/Lalapaşa",
-   "Edirne/Meriç",
-   "İzmir/İl belediyesi",
-   "İzmir/Bergama",
-   "İzmir/Beydağ",
-   "İzmir/Gaziemir",
-   "İzmir/Karaburun",
-   "İzmir/Menderes",
-   "İzmir/Urla",
-   "Kırklareli/Babaeski",
-   "Mersin/Anamur",
-   "Mersin/Çamlıyayla",
-   "Tekirdağ/Hayrabolu",
-   "Tekirdağ/Malkara"
+   "Muğla/Seydikemer"
   ],
   "tarih": "2026-12-22",
   "toplam": 269
@@ -1958,5 +1920,5 @@
  "son_hatalar": {
   "ana": []
  },
- "son_saglik": "2026-12-21"
+ "son_saglik": "2026-12-22"
 }
