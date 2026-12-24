@@ -81,11 +81,9 @@
   "erisilemeyen": [
    "İstanbul/Bahçelievler",
    "İstanbul/Şişli",
-   "Antalya/Konyaaltı",
-   "Balıkesir/Havran",
-   "Muğla/Seydikemer"
+   "Balıkesir/Havran"
   ],
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-24",
   "toplam": 269
  },
  "belediye_ilk": {
@@ -986,6 +984,7 @@
   "66032056226d0c32": "2026-12-02",
   "6613553dba6f91e3": "2026-12-02",
   "663d9957c6f92f7e": "2026-12-09",
+  "66d253f14b3a7b7a": "2026-12-24",
   "670632c9a07f7728": "2026-11-11",
   "671ab9811d4e0fee": "2026-11-11",
   "6731466c54db1052": "2026-11-14",
@@ -1815,6 +1814,7 @@
   "ea10f5caf0ad508b": "2026-11-11",
   "ea2ff2d971413e62": "2026-11-27",
   "ea383e27bd08afcc": "2026-11-23",
+  "eaaea2e9c612f60c": "2026-12-24",
   "eab710bc3b1ccb5a": "2026-12-08",
   "eabd82c8ef054e05": "2026-11-24",
   "eaeb959a3e78bed6": "2026-12-15",
