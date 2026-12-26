@@ -308,7 +308,7 @@
   "kamuilan.sbb.gov.tr": 2,
   "kariyerkapisi.gov.tr": 0,
   "kariyerkapisi.gov.tr (sayfa)": 1,
-  "osym.gov.tr": 1,
+  "osym.gov.tr": 0,
   "resmigazete.gov.tr": 0
  },
  "gorulen": {
@@ -2057,5 +2057,5 @@
  "son_hatalar": {
   "ana": []
  },
- "son_saglik": "2026-12-25"
+ "son_saglik": "2026-12-26"
 }
