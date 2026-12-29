@@ -79,11 +79,14 @@
   "erisilemeyen": [
    "İstanbul/Bahçelievler",
    "İstanbul/Şişli",
-   "Antalya/Finike",
+   "İstanbul/Ümraniye",
+   "Antalya/Konyaaltı",
    "Balıkesir/Havran",
-   "Tekirdağ/Malkara"
+   "Çanakkale/Eceabat",
+   "Mersin/Silifke",
+   "Muğla/Seydikemer"
   ],
-  "tarih": "2026-12-28",
+  "tarih": "2026-12-29",
   "toplam": 269
  },
  "belediye_ilk": {
@@ -2052,7 +2055,6 @@
   "fffc80bfbea21284": "2026-11-29"
  },
  "gunluk": {
-  "2026-11-28": 0,
   "2026-11-29": 2,
   "2026-11-30": 5,
   "2026-12-01": 1,
@@ -2082,7 +2084,8 @@
   "2026-12-25": 2,
   "2026-12-26": 3,
   "2026-12-27": 0,
-  "2026-12-28": 4
+  "2026-12-28": 4,
+  "2026-12-29": 0
  },
  "hata_sayac": {},
  "kuruldu": "2026-11-11",
