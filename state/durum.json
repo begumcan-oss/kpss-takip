@@ -79,10 +79,8 @@
   "erisilemeyen": [
    "İstanbul/Bahçelievler",
    "İstanbul/Şişli",
-   "Adana/Sarıçam",
-   "Antalya/Konyaaltı",
+   "Antalya/Korkuteli",
    "Balıkesir/Havran",
-   "Kırklareli/Lüleburgaz",
    "Muğla/Seydikemer"
   ],
   "tarih": "2027-01-01",
@@ -2343,5 +2341,5 @@
  "son_hatalar": {
   "ana": []
  },
- "son_saglik": "2026-12-31"
+ "son_saglik": "2027-01-01"
 }
